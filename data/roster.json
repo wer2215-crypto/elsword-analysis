@@ -1,0 +1,344 @@
+[
+  {
+    "id": "elsword",
+    "name": "엘소드",
+    "paths": [
+      {
+        "id": "elsword-line1",
+        "line": 1
+      },
+      {
+        "id": "elsword-line2",
+        "line": 2
+      },
+      {
+        "id": "elsword-line3",
+        "line": 3
+      },
+      {
+        "id": "elsword-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "aisha",
+    "name": "아이샤",
+    "paths": [
+      {
+        "id": "aisha-line1",
+        "line": 1
+      },
+      {
+        "id": "aisha-line2",
+        "line": 2
+      },
+      {
+        "id": "aisha-line3",
+        "line": 3
+      },
+      {
+        "id": "aisha-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "rena",
+    "name": "레나",
+    "paths": [
+      {
+        "id": "rena-line1",
+        "line": 1
+      },
+      {
+        "id": "rena-line2",
+        "line": 2
+      },
+      {
+        "id": "rena-line3",
+        "line": 3
+      },
+      {
+        "id": "rena-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "raven",
+    "name": "레이븐",
+    "paths": [
+      {
+        "id": "raven-line1",
+        "line": 1
+      },
+      {
+        "id": "raven-line2",
+        "line": 2
+      },
+      {
+        "id": "raven-line3",
+        "line": 3
+      },
+      {
+        "id": "raven-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "eve",
+    "name": "이브",
+    "paths": [
+      {
+        "id": "eve-line1",
+        "line": 1
+      },
+      {
+        "id": "eve-line2",
+        "line": 2
+      },
+      {
+        "id": "eve-line3",
+        "line": 3
+      },
+      {
+        "id": "eve-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "chung",
+    "name": "청",
+    "paths": [
+      {
+        "id": "chung-line1",
+        "line": 1
+      },
+      {
+        "id": "chung-line2",
+        "line": 2
+      },
+      {
+        "id": "chung-line3",
+        "line": 3
+      },
+      {
+        "id": "chung-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "ara",
+    "name": "아라",
+    "paths": [
+      {
+        "id": "ara-line1",
+        "line": 1
+      },
+      {
+        "id": "ara-line2",
+        "line": 2
+      },
+      {
+        "id": "ara-line3",
+        "line": 3
+      },
+      {
+        "id": "ara-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "elesis",
+    "name": "엘리시스",
+    "paths": [
+      {
+        "id": "elesis-line1",
+        "line": 1
+      },
+      {
+        "id": "elesis-line2",
+        "line": 2
+      },
+      {
+        "id": "elesis-line3",
+        "line": 3
+      },
+      {
+        "id": "elesis-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "add",
+    "name": "애드",
+    "paths": [
+      {
+        "id": "add-line1",
+        "line": 1
+      },
+      {
+        "id": "add-line2",
+        "line": 2
+      },
+      {
+        "id": "add-line3",
+        "line": 3
+      },
+      {
+        "id": "add-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "luciel",
+    "name": "루시엘",
+    "paths": [
+      {
+        "id": "luciel-line1",
+        "line": 1
+      },
+      {
+        "id": "luciel-line2",
+        "line": 2
+      },
+      {
+        "id": "luciel-line3",
+        "line": 3
+      },
+      {
+        "id": "luciel-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "rose",
+    "name": "로제",
+    "paths": [
+      {
+        "id": "rose-line1",
+        "line": 1
+      },
+      {
+        "id": "rose-line2",
+        "line": 2
+      },
+      {
+        "id": "rose-line3",
+        "line": 3
+      },
+      {
+        "id": "rose-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "ain",
+    "name": "아인",
+    "paths": [
+      {
+        "id": "ain-line1",
+        "line": 1
+      },
+      {
+        "id": "ain-line2",
+        "line": 2
+      },
+      {
+        "id": "ain-line3",
+        "line": 3
+      },
+      {
+        "id": "ain-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "laby",
+    "name": "라비",
+    "paths": [
+      {
+        "id": "etw",
+        "line": 1,
+        "name": "이터니티 위너"
+      },
+      {
+        "id": "laby-line2",
+        "line": 2
+      },
+      {
+        "id": "laby-line3",
+        "line": 3
+      },
+      {
+        "id": "laby-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "noah",
+    "name": "노아",
+    "paths": [
+      {
+        "id": "noah-line1",
+        "line": 1
+      },
+      {
+        "id": "noah-line2",
+        "line": 2
+      },
+      {
+        "id": "noah-line3",
+        "line": 3
+      },
+      {
+        "id": "noah-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "lithia",
+    "name": "리티아",
+    "paths": [
+      {
+        "id": "lithia-line1",
+        "line": 1
+      },
+      {
+        "id": "lithia-line2",
+        "line": 2
+      },
+      {
+        "id": "lithia-line3",
+        "line": 3
+      },
+      {
+        "id": "lithia-line4",
+        "line": 4
+      }
+    ]
+  },
+  {
+    "id": "kyrim",
+    "name": "카이림",
+    "paths": [
+      {
+        "id": "kyrim-line1",
+        "line": 1,
+        "name": "Exitus"
+      }
+    ]
+  }
+]
