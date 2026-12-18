@@ -1,1 +1,10 @@
-{"checkedAt":null,"observedVersion":null,"state":"not-configured","message":"12시간 버전 확인은 GitHub Actions 설정 후 시작됩니다. 검증된 스킬 피드 미연결."}
+{
+  "checkedAt": "2026-12-18T07:52:58.475423+00:00",
+  "observedVersion": "L.261217.1_3",
+  "state": "version-only",
+  "message": "CoboDex 버전 확인 성공 · 전체 상세 툴팁 피드 미연결",
+  "nameState": "current",
+  "nameMessage": "공개 스킬트리 이름 사전 확인 완료",
+  "nameClasses": 25,
+  "supportedClasses": 25
+}

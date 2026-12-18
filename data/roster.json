@@ -1,177 +1,35 @@
 [
   {
-    "id": "elsword",
-    "name": "엘소드",
-    "paths": [
-      {
-        "id": "elsword-line1",
-        "line": 1
-      },
-      {
-        "id": "elsword-line2",
-        "line": 2
-      },
-      {
-        "id": "elsword-line3",
-        "line": 3
-      },
-      {
-        "id": "elsword-line4",
-        "line": 4
-      }
-    ]
-  },
-  {
-    "id": "aisha",
-    "name": "아이샤",
-    "paths": [
-      {
-        "id": "aisha-line1",
-        "line": 1
-      },
-      {
-        "id": "aisha-line2",
-        "line": 2
-      },
-      {
-        "id": "aisha-line3",
-        "line": 3
-      },
-      {
-        "id": "aisha-line4",
-        "line": 4
-      }
-    ]
-  },
-  {
-    "id": "rena",
-    "name": "레나",
-    "paths": [
-      {
-        "id": "rena-line1",
-        "line": 1
-      },
-      {
-        "id": "rena-line2",
-        "line": 2
-      },
-      {
-        "id": "rena-line3",
-        "line": 3
-      },
-      {
-        "id": "rena-line4",
-        "line": 4
-      }
-    ]
-  },
-  {
-    "id": "raven",
-    "name": "레이븐",
-    "paths": [
-      {
-        "id": "raven-line1",
-        "line": 1
-      },
-      {
-        "id": "raven-line2",
-        "line": 2
-      },
-      {
-        "id": "raven-line3",
-        "line": 3
-      },
-      {
-        "id": "raven-line4",
-        "line": 4
-      }
-    ]
-  },
-  {
-    "id": "eve",
-    "name": "이브",
-    "paths": [
-      {
-        "id": "eve-line1",
-        "line": 1
-      },
-      {
-        "id": "eve-line2",
-        "line": 2
-      },
-      {
-        "id": "eve-line3",
-        "line": 3
-      },
-      {
-        "id": "eve-line4",
-        "line": 4
-      }
-    ]
-  },
-  {
     "id": "chung",
     "name": "청",
     "paths": [
       {
         "id": "chung-line1",
-        "line": 1
+        "line": 1,
+        "name": "코멧 크루세이더",
+        "sourceSlug": "cc",
+        "sourceTitle": "Comet Crusader"
       },
       {
         "id": "chung-line2",
-        "line": 2
+        "line": 2,
+        "name": "페이탈 팬텀",
+        "sourceSlug": "fp",
+        "sourceTitle": "Fatal Phantom"
       },
       {
         "id": "chung-line3",
-        "line": 3
+        "line": 3,
+        "name": "센츄리온",
+        "sourceSlug": "cet",
+        "sourceTitle": "Centurion"
       },
       {
         "id": "chung-line4",
-        "line": 4
-      }
-    ]
-  },
-  {
-    "id": "ara",
-    "name": "아라",
-    "paths": [
-      {
-        "id": "ara-line1",
-        "line": 1
-      },
-      {
-        "id": "ara-line2",
-        "line": 2
-      },
-      {
-        "id": "ara-line3",
-        "line": 3
-      },
-      {
-        "id": "ara-line4",
-        "line": 4
-      }
-    ]
-  },
-  {
-    "id": "elesis",
-    "name": "엘리시스",
-    "paths": [
-      {
-        "id": "elesis-line1",
-        "line": 1
-      },
-      {
-        "id": "elesis-line2",
-        "line": 2
-      },
-      {
-        "id": "elesis-line3",
-        "line": 3
-      },
-      {
-        "id": "elesis-line4",
-        "line": 4
+        "line": 4,
+        "name": "디우스 아에르",
+        "sourceSlug": "da",
+        "sourceTitle": "Dius Aer"
       }
     ]
   },
@@ -181,63 +39,31 @@
     "paths": [
       {
         "id": "add-line1",
-        "line": 1
+        "line": 1,
+        "name": "둠 브링어",
+        "sourceSlug": "dbr",
+        "sourceTitle": "Doom Bringer"
       },
       {
         "id": "add-line2",
-        "line": 2
+        "line": 2,
+        "name": "도미네이터",
+        "sourceSlug": "dom",
+        "sourceTitle": "Dominator"
       },
       {
         "id": "add-line3",
-        "line": 3
+        "line": 3,
+        "name": "매드 패러독스",
+        "sourceSlug": "mpx",
+        "sourceTitle": "Mad Paradox"
       },
       {
         "id": "add-line4",
-        "line": 4
-      }
-    ]
-  },
-  {
-    "id": "luciel",
-    "name": "루시엘",
-    "paths": [
-      {
-        "id": "luciel-line1",
-        "line": 1
-      },
-      {
-        "id": "luciel-line2",
-        "line": 2
-      },
-      {
-        "id": "luciel-line3",
-        "line": 3
-      },
-      {
-        "id": "luciel-line4",
-        "line": 4
-      }
-    ]
-  },
-  {
-    "id": "rose",
-    "name": "로제",
-    "paths": [
-      {
-        "id": "rose-line1",
-        "line": 1
-      },
-      {
-        "id": "rose-line2",
-        "line": 2
-      },
-      {
-        "id": "rose-line3",
-        "line": 3
-      },
-      {
-        "id": "rose-line4",
-        "line": 4
+        "line": 4,
+        "name": "오버마인드",
+        "sourceSlug": "om",
+        "sourceTitle": "Overmind"
       }
     ]
   },
@@ -247,19 +73,31 @@
     "paths": [
       {
         "id": "ain-line1",
-        "line": 1
+        "line": 1,
+        "name": "리히터",
+        "sourceSlug": "rt",
+        "sourceTitle": "Richter"
       },
       {
         "id": "ain-line2",
-        "line": 2
+        "line": 2,
+        "name": "블루헨",
+        "sourceSlug": "bl",
+        "sourceTitle": "Bluhen"
       },
       {
         "id": "ain-line3",
-        "line": 3
+        "line": 3,
+        "name": "헤르셔",
+        "sourceSlug": "hr",
+        "sourceTitle": "Herrscher"
       },
       {
         "id": "ain-line4",
-        "line": 4
+        "line": 4,
+        "name": "비고트",
+        "sourceSlug": "bi",
+        "sourceTitle": "Opferung"
       }
     ]
   },
@@ -270,19 +108,30 @@
       {
         "id": "etw",
         "line": 1,
-        "name": "이터니티 위너"
+        "name": "이터니티 위너",
+        "sourceSlug": "etw",
+        "sourceTitle": "Eternity Winner"
       },
       {
         "id": "laby-line2",
-        "line": 2
+        "line": 2,
+        "name": "라디언트 소울",
+        "sourceSlug": "ras",
+        "sourceTitle": "Radiant Soul"
       },
       {
         "id": "laby-line3",
-        "line": 3
+        "line": 3,
+        "name": "니샤 라비린스",
+        "sourceSlug": "nl",
+        "sourceTitle": "Nisha Labyrinth"
       },
       {
         "id": "laby-line4",
-        "line": 4
+        "line": 4,
+        "name": "트윈즈 피카로",
+        "sourceSlug": "tp",
+        "sourceTitle": "Twins Picaro"
       }
     ]
   },
@@ -292,19 +141,31 @@
     "paths": [
       {
         "id": "noah-line1",
-        "line": 1
+        "line": 1,
+        "name": "리버레이터",
+        "sourceSlug": "lb",
+        "sourceTitle": "Liberator"
       },
       {
         "id": "noah-line2",
-        "line": 2
+        "line": 2,
+        "name": "셀레스티아",
+        "sourceSlug": "cl",
+        "sourceTitle": "Celestia"
       },
       {
         "id": "noah-line3",
-        "line": 3
+        "line": 3,
+        "name": "닉스 피에타",
+        "sourceSlug": "np",
+        "sourceTitle": "Nyx Pieta"
       },
       {
         "id": "noah-line4",
-        "line": 4
+        "line": 4,
+        "name": "모르페우스",
+        "sourceSlug": "mp",
+        "sourceTitle": "Morpheus"
       }
     ]
   },
@@ -314,30 +175,44 @@
     "paths": [
       {
         "id": "lithia-line1",
-        "line": 1
+        "line": 1,
+        "name": "젬블리스",
+        "sourceSlug": "gb",
+        "sourceTitle": "Gembliss"
       },
       {
         "id": "lithia-line2",
-        "line": 2
+        "line": 2,
+        "name": "애버리스",
+        "sourceSlug": "av",
+        "sourceTitle": "Avarice"
       },
       {
         "id": "lithia-line3",
-        "line": 3
+        "line": 3,
+        "name": "아클리스",
+        "sourceSlug": "ac",
+        "sourceTitle": "Achlys"
       },
       {
         "id": "lithia-line4",
-        "line": 4
+        "line": 4,
+        "name": "미스치프",
+        "sourceSlug": "mi",
+        "sourceTitle": "Mischief"
       }
     ]
   },
   {
     "id": "kyrim",
-    "name": "카이림",
+    "name": "키림",
     "paths": [
       {
         "id": "kyrim-line1",
         "line": 1,
-        "name": "Exitus"
+        "name": "엑시투스",
+        "sourceSlug": "ex",
+        "sourceTitle": "Exitus"
       }
     ]
   }

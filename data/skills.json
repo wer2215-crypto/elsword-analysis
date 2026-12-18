@@ -1,20 +1,149 @@
 {
- "version":"L.261217.1_3","effectiveDate":"2026-12-17","source":"https://cobodex.eu/kr/character/etw","verifiedAt":"2026-12-18","jobs":[{"id":"etw","name":"이터니티 위너","character":"라비","role":"물리 딜러","skills":[
- {"id":"kapow","name":"우도쾅 펀치","variant":"체인지","cd":14,"mp":200,"damage":"594% 연타","role":"주력기","command":true,"charges":2,"effect":"센티멘탈 1개당 방어력 8% 무시 (최대 80%). 위대한 탄생 중 4회 충전.","url":"https://cobodex.eu/kr/skill/913001"},
- {"id":"mont","name":"몽블랑","variant":"진","cd":22,"mp":300,"damage":"2139% 연타","role":"대형 보스 보조기","command":true,"charges":1,"effect":"센티멘탈 1개당 피해량 1% 증가 (최대 10%). 이젠 괜찮아 발동."},
- {"id":"tropical","name":"트로피칼 팡야","variant":"진","cd":17,"mp":300,"damage":"2541% + 206% 연타","role":"지속형 보조기","effect":"타격 가능한 시간이 충분한 구간에 활용."},
- {"id":"orb","name":"라비옥","variant":"진","cd":21,"mp":240,"damage":"1331% 연타","role":"버프 및 보조기","command":true,"charges":1,"duration":20,"effect":"센티멘탈 1개당 크리티컬 데미지 2% 증가 (최대 20%), 20초."},
- {"id":"pouch","name":"만능 주머니샤","variant":"진","cd":15,"mp":200,"damage":"1191% 연타","role":"디버프","duration":15,"effect":"물리/마법 방어력 20% 감소, 받는 피해 12% 증가. 이젠 괜찮아 발동. 가속화 특성 적용 시 기본 쿨타임 10.5초."},
- {"id":"splash","name":"슈플렝 : 라비의 길","variant":"체인지","cd":15,"mp":200,"damage":"1470% 연타","role":"핵심 버프","duration":12,"effect":"절제 상태에서 센티멘탈 포인트를 소모하지 않음.","url":"https://cobodex.eu/kr/skill/913028"},
- {"id":"swim","name":"첨벙첨벙 : 무시무시한 걸 데려와","variant":"체인지","cd":22,"mp":300,"damage":"789% 연타","role":"상황별 보조기","command":true,"charges":1,"effect":"센티멘탈 1개당 피해량 2% 증가 (최대 20%). 이젠 괜찮아 발동."},
- {"id":"aurora","name":"이너 오로라","variant":"진","cd":5,"mp":80,"damage":"1198%","role":"공격력 버프","duration":20,"effect":"공격력 10% 증가, 0.33초당 센티멘탈 1개 회복. 확인사살(2) 특성 적용 시 공격력 13%."},
- {"id":"birth","name":"위대한 탄생","variant":"일반","cd":180,"mp":300,"role":"하이퍼 액티브","duration":120,"effect":"커맨드 스킬 충전 2회 추가, 슈퍼아머 및 받는 피해 20% 감소."},
- {"id":"mix","name":"믹스시스","role":"보조기","command":true,"effect":"이젠 괜찮아 발동."}
- ],"passives":[
- {"name":"몽둥이에 불과해","effect":"커맨드 발동 스킬 소모 MP 12% 감소. 60% 확률로 스페셜 액티브 쿨타임 초기화, 내부 쿨타임 8초. MP 회수율 30% 증가 10초."},
- {"name":"해방된 의지 : 럼블 펌","effect":"각성 스킬 사용 시 쿨타임 가속 1.65배 20초, 속성 저항력 100 감소 15초."},
- {"name":"이젠 괜찮아","effect":"니샤 관련 스킬 사용 시 물리 공격력 15% 및 모든 피해량 20% 증가 12초."},
- {"name":"오마주","effect":"커맨드 발동 스킬 피해량 20% 증가."},
- {"name":"마이트 라비","effect":"즉시 시전 모드를 켜면 우도쾅 펀치 2회 충전 및 위대한 탄생 충전 증가 효과 제한."}
- ]}]
+  "version": "L.261217.1_3",
+  "effectiveDate": "2026-12-17",
+  "source": "https://cobodex.eu/kr/character/etw",
+  "verifiedAt": "2026-12-18",
+  "jobs": [
+    {
+      "id": "etw",
+      "name": "이터니티 위너",
+      "character": "라비",
+      "role": "물리 딜러",
+      "skills": [
+        {
+          "id": "kapow",
+          "name": "우도쾅 펀치",
+          "variant": "체인지",
+          "cd": 14,
+          "mp": 200,
+          "damage": "594% 연타",
+          "role": "주력기",
+          "command": true,
+          "charges": 2,
+          "effect": "센티멘탈 1개당 방어력 8% 무시 (최대 80%). 위대한 탄생 중 4회 충전.",
+          "url": "https://cobodex.eu/kr/skill/913001"
+        },
+        {
+          "id": "mont",
+          "name": "몽블랑",
+          "variant": "진",
+          "cd": 22,
+          "mp": 300,
+          "damage": "2139% 연타",
+          "role": "대형 보스 보조기",
+          "command": true,
+          "charges": 1,
+          "effect": "센티멘탈 1개당 피해량 1% 증가 (최대 10%). 이젠 괜찮아 발동."
+        },
+        {
+          "id": "tropical",
+          "name": "트로피칼 팡야",
+          "variant": "진",
+          "cd": 17,
+          "mp": 300,
+          "damage": "2541% + 206% 연타",
+          "role": "지속형 보조기",
+          "effect": "타격 가능한 시간이 충분한 구간에 활용."
+        },
+        {
+          "id": "orb",
+          "name": "라비옥",
+          "variant": "진",
+          "cd": 21,
+          "mp": 240,
+          "damage": "1331% 연타",
+          "role": "버프 및 보조기",
+          "command": true,
+          "charges": 1,
+          "duration": 20,
+          "effect": "센티멘탈 1개당 크리티컬 데미지 2% 증가 (최대 20%), 20초."
+        },
+        {
+          "id": "pouch",
+          "name": "만능 주머니샤",
+          "variant": "진",
+          "cd": 15,
+          "mp": 200,
+          "damage": "1191% 연타",
+          "role": "디버프",
+          "duration": 15,
+          "effect": "물리/마법 방어력 20% 감소, 받는 피해 12% 증가. 이젠 괜찮아 발동. 가속화 특성 적용 시 기본 쿨타임 10.5초."
+        },
+        {
+          "id": "splash",
+          "name": "슈플렝 : 라비의 길",
+          "variant": "체인지",
+          "cd": 15,
+          "mp": 200,
+          "damage": "1470% 연타",
+          "role": "핵심 버프",
+          "duration": 12,
+          "effect": "절제 상태에서 센티멘탈 포인트를 소모하지 않음.",
+          "url": "https://cobodex.eu/kr/skill/913028"
+        },
+        {
+          "id": "swim",
+          "name": "첨벙첨벙 : 무시무시한 걸 데려와",
+          "variant": "체인지",
+          "cd": 22,
+          "mp": 300,
+          "damage": "789% 연타",
+          "role": "상황별 보조기",
+          "command": true,
+          "charges": 1,
+          "effect": "센티멘탈 1개당 피해량 2% 증가 (최대 20%). 이젠 괜찮아 발동."
+        },
+        {
+          "id": "aurora",
+          "name": "이너 오로라",
+          "variant": "진",
+          "cd": 5,
+          "mp": 80,
+          "damage": "1198%",
+          "role": "공격력 버프",
+          "duration": 20,
+          "effect": "공격력 10% 증가, 0.33초당 센티멘탈 1개 회복. 확인사살(2) 특성 적용 시 공격력 13%."
+        },
+        {
+          "id": "birth",
+          "name": "위대한 탄생",
+          "variant": "일반",
+          "cd": 180,
+          "mp": 300,
+          "role": "하이퍼 액티브",
+          "duration": 120,
+          "effect": "커맨드 스킬 충전 2회 추가, 슈퍼아머 및 받는 피해 20% 감소."
+        },
+        {
+          "id": "mix",
+          "name": "믹스시스",
+          "role": "보조기",
+          "command": true,
+          "effect": "이젠 괜찮아 발동."
+        }
+      ],
+      "passives": [
+        {
+          "name": "몽둥이에 불과해",
+          "effect": "커맨드 발동 스킬 소모 MP 12% 감소. 60% 확률로 스페셜 액티브 쿨타임 초기화, 내부 쿨타임 8초. MP 회수율 30% 증가 10초."
+        },
+        {
+          "name": "해방된 의지 : 럼블 펌",
+          "effect": "각성 스킬 사용 시 쿨타임 가속 1.65배 20초, 속성 저항력 100 감소 15초."
+        },
+        {
+          "name": "이젠 괜찮아",
+          "effect": "니샤 관련 스킬 사용 시 물리 공격력 15% 및 모든 피해량 20% 증가 12초."
+        },
+        {
+          "name": "오마주",
+          "effect": "커맨드 발동 스킬 피해량 20% 증가."
+        },
+        {
+          "name": "마이트 라비",
+          "effect": "즉시 시전 모드를 켜면 우도쾅 펀치 2회 충전 및 위대한 탄생 충전 증가 효과 제한."
+        }
+      ]
+    }
+  ]
 }
