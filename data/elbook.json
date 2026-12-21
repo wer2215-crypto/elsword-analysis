@@ -1,0 +1,1532 @@
+{
+  "checkedAt": "2026-12-21",
+  "party": [
+    {
+      "id": "c01j1",
+      "character": "엘소드",
+      "name": "나이트엠퍼러",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c01j1.webp",
+      "source": "https://elbook.kr/jobs.html#c01j1"
+    },
+    {
+      "id": "c01j2",
+      "character": "엘소드",
+      "name": "룬마스터",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c01j2.webp",
+      "source": "https://elbook.kr/jobs.html#c01j2"
+    },
+    {
+      "id": "c01j3",
+      "character": "엘소드",
+      "name": "임모탈",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c01j3.webp",
+      "source": "https://elbook.kr/jobs.html#c01j3"
+    },
+    {
+      "id": "c01j4",
+      "character": "엘소드",
+      "name": "제네시스",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c01j4.webp",
+      "source": "https://elbook.kr/jobs.html#c01j4"
+    },
+    {
+      "id": "c02j1",
+      "character": "아이샤",
+      "name": "에테르세이지",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c02j1.webp",
+      "source": "https://elbook.kr/jobs.html#c02j1"
+    },
+    {
+      "id": "c02j2",
+      "character": "아이샤",
+      "name": "오즈소서러",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c02j2.webp",
+      "source": "https://elbook.kr/jobs.html#c02j2"
+    },
+    {
+      "id": "c02j3",
+      "character": "아이샤",
+      "name": "메타모르피",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c02j3.webp",
+      "source": "https://elbook.kr/jobs.html#c02j3"
+    },
+    {
+      "id": "c02j4",
+      "character": "아이샤",
+      "name": "로드아조트",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c02j4.webp",
+      "source": "https://elbook.kr/jobs.html#c02j4"
+    },
+    {
+      "id": "c03j1",
+      "character": "레나",
+      "name": "아네모스",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c03j1.webp",
+      "source": "https://elbook.kr/jobs.html#c03j1"
+    },
+    {
+      "id": "c03j2",
+      "character": "레나",
+      "name": "데이브레이커",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c03j2.webp",
+      "source": "https://elbook.kr/jobs.html#c03j2"
+    },
+    {
+      "id": "c03j3",
+      "character": "레나",
+      "name": "트와일라잇",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c03j3.webp",
+      "source": "https://elbook.kr/jobs.html#c03j3"
+    },
+    {
+      "id": "c03j4",
+      "character": "레나",
+      "name": "프로피티스",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c03j4.webp",
+      "source": "https://elbook.kr/jobs.html#c03j4"
+    },
+    {
+      "id": "c04j1",
+      "character": "레이븐",
+      "name": "퓨리어스 블레이드",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c04j1.webp",
+      "source": "https://elbook.kr/jobs.html#c04j1"
+    },
+    {
+      "id": "c04j2",
+      "character": "레이븐",
+      "name": "레이지하츠",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c04j2.webp",
+      "source": "https://elbook.kr/jobs.html#c04j2"
+    },
+    {
+      "id": "c04j3",
+      "character": "레이븐",
+      "name": "노바 임페라이터",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c04j3.webp",
+      "source": "https://elbook.kr/jobs.html#c04j3"
+    },
+    {
+      "id": "c04j4",
+      "character": "레이븐",
+      "name": "레버넌트",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c04j4.webp",
+      "source": "https://elbook.kr/jobs.html#c04j4"
+    },
+    {
+      "id": "c05j1",
+      "character": "이브",
+      "name": "코드 얼티메이트",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c05j1.webp",
+      "source": "https://elbook.kr/jobs.html#c05j1"
+    },
+    {
+      "id": "c05j2",
+      "character": "이브",
+      "name": "코드 에센시아",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c05j2.webp",
+      "source": "https://elbook.kr/jobs.html#c05j2"
+    },
+    {
+      "id": "c05j3",
+      "character": "이브",
+      "name": "코드 사리엘",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c05j3.webp",
+      "source": "https://elbook.kr/jobs.html#c05j3"
+    },
+    {
+      "id": "c05j4",
+      "character": "이브",
+      "name": "코드 안티테제",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c05j4.webp",
+      "source": "https://elbook.kr/jobs.html#c05j4"
+    },
+    {
+      "id": "c06j1",
+      "character": "청",
+      "name": "코멧 크루세이더",
+      "role": "딜러",
+      "own": "chung-line1",
+      "portrait": "https://elbook.kr/icons/c06j1.webp",
+      "source": "https://elbook.kr/jobs.html#c06j1"
+    },
+    {
+      "id": "c06j2",
+      "character": "청",
+      "name": "페이탈 팬텀",
+      "role": "딜러",
+      "own": "chung-line2",
+      "portrait": "https://elbook.kr/icons/c06j2.webp",
+      "source": "https://elbook.kr/jobs.html#c06j2"
+    },
+    {
+      "id": "c06j3",
+      "character": "청",
+      "name": "센츄리온",
+      "role": "딜러",
+      "own": "chung-line3",
+      "portrait": "https://elbook.kr/icons/c06j3.webp",
+      "source": "https://elbook.kr/jobs.html#c06j3"
+    },
+    {
+      "id": "c06j4",
+      "character": "청",
+      "name": "디우스 아에르",
+      "role": "지원",
+      "own": "chung-line4",
+      "portrait": "https://elbook.kr/icons/c06j4.webp",
+      "source": "https://elbook.kr/jobs.html#c06j4"
+    },
+    {
+      "id": "c07j1",
+      "character": "아라",
+      "name": "비천",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c07j1.webp",
+      "source": "https://elbook.kr/jobs.html#c07j1"
+    },
+    {
+      "id": "c07j2",
+      "character": "아라",
+      "name": "범황",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c07j2.webp",
+      "source": "https://elbook.kr/jobs.html#c07j2"
+    },
+    {
+      "id": "c07j3",
+      "character": "아라",
+      "name": "대라",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c07j3.webp",
+      "source": "https://elbook.kr/jobs.html#c07j3"
+    },
+    {
+      "id": "c07j4",
+      "character": "아라",
+      "name": "일천",
+      "role": "지원",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c07j4.webp",
+      "source": "https://elbook.kr/jobs.html#c07j4"
+    },
+    {
+      "id": "c08j1",
+      "character": "엘리시스",
+      "name": "엠파이어 소드",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c08j1.webp",
+      "source": "https://elbook.kr/jobs.html#c08j1"
+    },
+    {
+      "id": "c08j2",
+      "character": "엘리시스",
+      "name": "플레임 로드",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c08j2.webp",
+      "source": "https://elbook.kr/jobs.html#c08j2"
+    },
+    {
+      "id": "c08j3",
+      "character": "엘리시스",
+      "name": "블러디 퀸",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c08j3.webp",
+      "source": "https://elbook.kr/jobs.html#c08j3"
+    },
+    {
+      "id": "c08j4",
+      "character": "엘리시스",
+      "name": "아드레스티아",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c08j4.webp",
+      "source": "https://elbook.kr/jobs.html#c08j4"
+    },
+    {
+      "id": "c09j1",
+      "character": "애드",
+      "name": "둠브링어",
+      "role": "딜러",
+      "own": "add-line1",
+      "portrait": "https://elbook.kr/icons/c09j1.webp",
+      "source": "https://elbook.kr/jobs.html#c09j1"
+    },
+    {
+      "id": "c09j2",
+      "character": "애드",
+      "name": "도미네이터",
+      "role": "딜러",
+      "own": "add-line2",
+      "portrait": "https://elbook.kr/icons/c09j2.webp",
+      "source": "https://elbook.kr/jobs.html#c09j2"
+    },
+    {
+      "id": "c09j3",
+      "character": "애드",
+      "name": "매드패러독스",
+      "role": "딜러",
+      "own": "add-line3",
+      "portrait": "https://elbook.kr/icons/c09j3.webp",
+      "source": "https://elbook.kr/jobs.html#c09j3"
+    },
+    {
+      "id": "c09j4",
+      "character": "애드",
+      "name": "오버마인드",
+      "role": "지원",
+      "own": "add-line4",
+      "portrait": "https://elbook.kr/icons/c09j4.webp",
+      "source": "https://elbook.kr/jobs.html#c09j4"
+    },
+    {
+      "id": "c10j1",
+      "character": "루/시엘",
+      "name": "카타스트로피",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c10j1.webp",
+      "source": "https://elbook.kr/jobs.html#c10j1"
+    },
+    {
+      "id": "c10j2",
+      "character": "루/시엘",
+      "name": "이노센트",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c10j2.webp",
+      "source": "https://elbook.kr/jobs.html#c10j2"
+    },
+    {
+      "id": "c10j3",
+      "character": "루/시엘",
+      "name": "디앙겔리온",
+      "role": "딜러",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c10j3.webp",
+      "source": "https://elbook.kr/jobs.html#c10j3"
+    },
+    {
+      "id": "c10j4",
+      "character": "루/시엘",
+      "name": "데메르시오",
+      "role": "지원",
+      "own": null,
+      "portrait": "https://elbook.kr/icons/c10j4.webp",
+      "source": "https://elbook.kr/jobs.html#c10j4"
+    },
+    {
+      "id": "c12j1",
+      "character": "아인",
+      "name": "리히터",
+      "role": "딜러",
+      "own": "ain-line1",
+      "portrait": "https://elbook.kr/icons/c12j1.webp",
+      "source": "https://elbook.kr/jobs.html#c12j1"
+    },
+    {
+      "id": "c12j2",
+      "character": "아인",
+      "name": "블루헨",
+      "role": "지원",
+      "own": "ain-line2",
+      "portrait": "https://elbook.kr/icons/c12j2.webp",
+      "source": "https://elbook.kr/jobs.html#c12j2"
+    },
+    {
+      "id": "c12j3",
+      "character": "아인",
+      "name": "헤르셔",
+      "role": "딜러",
+      "own": "ain-line3",
+      "portrait": "https://elbook.kr/icons/c12j3.webp",
+      "source": "https://elbook.kr/jobs.html#c12j3"
+    },
+    {
+      "id": "c12j4",
+      "character": "아인",
+      "name": "비고트",
+      "role": "딜러",
+      "own": "ain-line4",
+      "portrait": "https://elbook.kr/icons/c12j4.webp",
+      "source": "https://elbook.kr/jobs.html#c12j4"
+    },
+    {
+      "id": "c13j1",
+      "character": "라비",
+      "name": "이터니티 위너",
+      "role": "딜러",
+      "own": "etw",
+      "portrait": "https://elbook.kr/icons/c13j1.webp",
+      "source": "https://elbook.kr/jobs.html#c13j1"
+    },
+    {
+      "id": "c13j2",
+      "character": "라비",
+      "name": "라디언트 소울",
+      "role": "지원",
+      "own": "laby-line2",
+      "portrait": "https://elbook.kr/icons/c13j2.webp",
+      "source": "https://elbook.kr/jobs.html#c13j2"
+    },
+    {
+      "id": "c13j4",
+      "character": "라비",
+      "name": "니샤 라비린스",
+      "role": "딜러",
+      "own": "laby-line3",
+      "portrait": "https://elbook.kr/icons/c13j4.webp",
+      "source": "https://elbook.kr/jobs.html#c13j4"
+    },
+    {
+      "id": "c13j3",
+      "character": "라비",
+      "name": "트윈즈 피카로",
+      "role": "딜러",
+      "own": "laby-line4",
+      "portrait": "https://elbook.kr/icons/c13j3.webp",
+      "source": "https://elbook.kr/jobs.html#c13j3"
+    },
+    {
+      "id": "c14j1",
+      "character": "노아",
+      "name": "리버레이터",
+      "role": "딜러",
+      "own": "noah-line1",
+      "portrait": "https://elbook.kr/icons/c14j1.webp",
+      "source": "https://elbook.kr/jobs.html#c14j1"
+    },
+    {
+      "id": "c14j2",
+      "character": "노아",
+      "name": "셀레스티아",
+      "role": "딜러",
+      "own": "noah-line2",
+      "portrait": "https://elbook.kr/icons/c14j2.webp",
+      "source": "https://elbook.kr/jobs.html#c14j2"
+    },
+    {
+      "id": "c14j3",
+      "character": "노아",
+      "name": "닉스 피에타",
+      "role": "지원",
+      "own": "noah-line3",
+      "portrait": "https://elbook.kr/icons/c14j3.webp",
+      "source": "https://elbook.kr/jobs.html#c14j3"
+    },
+    {
+      "id": "c14j4",
+      "character": "노아",
+      "name": "모르페우스",
+      "role": "딜러",
+      "own": "noah-line4",
+      "portrait": "https://elbook.kr/icons/c14j4.webp",
+      "source": "https://elbook.kr/jobs.html#c14j4"
+    },
+    {
+      "id": "c15j1",
+      "character": "리티아",
+      "name": "젬블리스",
+      "role": "딜러",
+      "own": "lithia-line1",
+      "portrait": "https://elbook.kr/icons/c15j1.webp",
+      "source": "https://elbook.kr/jobs.html#c15j1"
+    },
+    {
+      "id": "c15j2",
+      "character": "리티아",
+      "name": "애버리스",
+      "role": "지원",
+      "own": "lithia-line2",
+      "portrait": "https://elbook.kr/icons/c15j2.webp",
+      "source": "https://elbook.kr/jobs.html#c15j2"
+    },
+    {
+      "id": "c15j3",
+      "character": "리티아",
+      "name": "아클리스",
+      "role": "딜러",
+      "own": "lithia-line3",
+      "portrait": "https://elbook.kr/icons/c15j3.webp",
+      "source": "https://elbook.kr/jobs.html#c15j3"
+    },
+    {
+      "id": "c15j4",
+      "character": "리티아",
+      "name": "미스치프",
+      "role": "딜러",
+      "own": "lithia-line4",
+      "portrait": "https://elbook.kr/icons/c15j4.webp",
+      "source": "https://elbook.kr/jobs.html#c15j4"
+    },
+    {
+      "id": "c16j1",
+      "character": "키림",
+      "name": "엑시투스",
+      "role": "딜러",
+      "own": "kyrim-line1",
+      "portrait": "https://elbook.kr/icons/c16j1.webp",
+      "source": "https://elbook.kr/jobs.html#c16j1"
+    }
+  ],
+  "guides": {
+    "c06j1": {
+      "updated": "2026-12-09",
+      "traits": "시전 속도 · 소중형 · 자원",
+      "check": "주력기 사용 빈도와 선후딜, 생존 지원을 따로 검토하세요. 대형 보스 기록과 소중형 기록을 동일한 기준으로 평가하지 않습니다.",
+      "stale": false
+    },
+    "c06j2": {
+      "updated": "2026-12-13",
+      "traits": "순간 화력 · 거리 조절",
+      "check": "회당 타격수가 달라진 스킬의 시전 거리와 실제 딜 구간을 점검하세요.",
+      "stale": false
+    },
+    "c06j3": {
+      "updated": "2026-12-15",
+      "traits": "대형 상성 · 강렬/초월",
+      "check": "보스 크기에 따라 강렬·초월 주력기의 피해 구성과 회당 효율을 비교하세요.",
+      "stale": false
+    },
+    "c06j4": {
+      "updated": "2026-12-13",
+      "traits": "지원 · 스킬 순환",
+      "check": "피해량보다 기록된 지원 기여와 사용 빈도를 우선 확인하세요.",
+      "stale": false
+    },
+    "c09j1": {
+      "updated": "2026-12-09",
+      "traits": "소중형 · 각성",
+      "check": "보스 크기와 각성 전후의 주력기 운용을 영상에서 확인하세요.",
+      "stale": false
+    },
+    "c09j2": {
+      "updated": "2026-12-10",
+      "traits": "설치 · 마클 · 지속딜",
+      "check": "마스터 스킬 활용과 설치기 타격수를 함께 검토하세요. 짧은 공격 구간에서는 장기전 기록과 직접 비교하지 않습니다.",
+      "stale": false
+    },
+    "c09j3": {
+      "updated": "2026-12-19",
+      "traits": "대형 · 주력기 집중 · 거리",
+      "check": "주력기 분당 사용 빈도와 타격수, 공격 가능한 시간의 거리 조절을 비교하세요.",
+      "stale": false
+    },
+    "c09j4": {
+      "updated": "2026-12-09",
+      "traits": "지원 · 하액/마클 가속",
+      "check": "회복과 쿨 보조 효과는 지원량 숫자 하나로 환산되지 않습니다. 지원 범위와 재적용 타이밍을 영상에서 확인하세요.",
+      "stale": false
+    },
+    "c12j1": {
+      "updated": "2026-12-09",
+      "traits": "대형 · 빠른 회전",
+      "check": "보스 크기별 주력기 회당 피해와 사용 빈도를 분리해 검토하세요.",
+      "stale": false
+    },
+    "c12j2": {
+      "updated": "2026-12-17",
+      "traits": "지원 · 아이트",
+      "check": "지원 기록을 우선 확인하고 아이트 및 회복 운용은 영상으로 검토하세요.",
+      "stale": false
+    },
+    "c12j3": {
+      "updated": "2026-12-09",
+      "traits": "설치 · 거리 · 대형",
+      "check": "보스 이동 전후 설치기 적중과 거리 조절에 따른 회당 타격 변화를 검토하세요.",
+      "stale": false
+    },
+    "c12j4": {
+      "updated": "2026-12-09",
+      "traits": "소중형 · 순간 화력",
+      "check": "거리별 회당 피해와 짧은 버프 구간에서의 주력기 활용을 검토하세요.",
+      "stale": false
+    },
+    "c13j1": {
+      "updated": "2026-12-13",
+      "traits": "강렬 주력기 · 하액 · 충전",
+      "check": "우도쾅 펀치 집중도가 높아도 이상으로 판정하지 않습니다. 벽 타격과 보스 크기, 충전 공백을 별도로 검토하세요.",
+      "stale": false
+    },
+    "c13j2": {
+      "updated": "2026-12-08",
+      "traits": "지원 · 회복 · 빙결",
+      "check": "지원 기여를 우선 보고 회복 공백은 패턴과 쿨 순환을 확인하는 참고 지표로 사용하세요.",
+      "stale": false
+    },
+    "c13j4": {
+      "updated": "2026-12-09",
+      "traits": "사이클 · 거리 조절",
+      "check": "주력기 회당 타격과 사용 빈도, 파티 지원에 따른 순환 차이를 확인하세요.",
+      "stale": false
+    },
+    "c13j3": {
+      "updated": "2026-12-09",
+      "traits": "지속딜 · 검은 기운",
+      "check": "예열 이후 주력기의 회당 효율을 검토하세요. 짧은 구간에서는 자원 유지 상태를 알 수 없으므로 숙련도를 판단하지 않습니다.",
+      "stale": false
+    },
+    "c14j1": {
+      "updated": "2026-12-12",
+      "traits": "각성 · 짧은 딜타임",
+      "check": "전체 시간 대비 빈도와 짧은 공격 기회의 피해 집중을 구분하세요. 달 상태는 영상 확인이 필요합니다.",
+      "stale": false
+    },
+    "c14j2": {
+      "updated": "2026-12-13",
+      "traits": "마클 · 대형 · 거리",
+      "check": "마스터 스킬 기록과 회당 타격을 우선 점검하세요. 보스 이동이나 Z축 차이가 있을 수 있습니다.",
+      "stale": false
+    },
+    "c14j3": {
+      "updated": "2026-12-09",
+      "traits": "지원 · 하액/마클 가속",
+      "check": "지원량뿐 아니라 딜러의 쿨 보조와 지원 도달 범위를 영상에서 확인하세요.",
+      "stale": false
+    },
+    "c14j4": {
+      "updated": "2026-12-12",
+      "traits": "지속딜 · 각성",
+      "check": "보스 이동에 따른 다단히트 누락과 각성 관리 여부를 구분해 점검하세요.",
+      "stale": false
+    },
+    "c15j1": {
+      "updated": "2026-12-09",
+      "traits": "빠른 사이클 · MP",
+      "check": "주력 스킬의 분당 빈도와 회당 피해 변화로 사이클 변화를 비교하세요.",
+      "stale": false
+    },
+    "c15j2": {
+      "updated": "2026-12-09",
+      "traits": "지원 · 회복 범위",
+      "check": "공격 피해보다 지원 기여를 우선 보고 회복 범위와 패턴을 확인하세요.",
+      "stale": false
+    },
+    "c15j3": {
+      "updated": "2026-12-09",
+      "traits": "틈 · 디버프 · 대형",
+      "check": "디버프 면역과 틈 관리 상태에 따라 피해가 달라질 수 있습니다. 회당 타격을 별도로 확인하세요.",
+      "stale": false
+    },
+    "c15j4": {
+      "updated": "2026-12-11",
+      "traits": "순간 화력 · 예열",
+      "check": "예열 여부와 각성, 보스 크기에 따른 회당 타격 차이를 비교하세요.",
+      "stale": false
+    },
+    "c16j1": {
+      "updated": "2026-12-09",
+      "traits": "빠른 회전 · 주력기",
+      "check": "12/17 밸런스 패치 뒤 엘북 평가 자체가 변경 가능성을 표시하므로 상세 운용 판단을 보류합니다.",
+      "stale": true
+    }
+  },
+  "etwCommon": [
+    "슈플렝 : 라비의 길",
+    "트로피칼 팡야",
+    "라비옥",
+    "위대한 탄생",
+    "이너 오로라",
+    "몽블랑",
+    "첨벙첨벙 : 무시무시한 걸 데려와",
+    "만능 주머니샤",
+    "우도쾅 펀치"
+  ],
+  "supportTraits": {
+    "c06j4": {
+      "traits": "특수자원 회복(마클 3단계 이상) · 강기습 유지",
+      "updated": "2026-12-13"
+    },
+    "c07j4": {
+      "traits": "지속적인 힐 지원 · 시너지 유지 용이",
+      "updated": "2026-12-12"
+    },
+    "c09j4": {
+      "traits": "원거리 힐 · 특수자원 회복 · 하액/마클 쿨가속",
+      "updated": "2026-12-09"
+    },
+    "c10j4": {
+      "traits": "순간 피해 감소 · 지속 힐",
+      "updated": "2026-12-08"
+    },
+    "c12j2": {
+      "traits": "지속 힐 · 특수자원 보조 · 기동성",
+      "updated": "2026-12-17"
+    },
+    "c13j2": {
+      "traits": "긴 빙결",
+      "updated": "2026-12-08"
+    },
+    "c14j3": {
+      "traits": "구원 자원 보조 · 염원 하액/마클 쿨가속 · 지속 힐",
+      "updated": "2026-12-09"
+    },
+    "c15j2": {
+      "traits": "서약자 추가 지원 · 보호막",
+      "updated": "2026-12-09"
+    }
+  },
+  "partyProfiles": {
+    "c01j1": {
+      "updated": "2026-12-08",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "tempo": "지속형",
+      "trait": "설치 주력기와 자버프 예열",
+      "provides": [],
+      "needs": [
+        "position",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c01j2": {
+      "updated": "2026-12-08",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "tempo": "빠른 순환",
+      "trait": "가로 타점, 강렬·초월 분산, MP 부담",
+      "provides": [],
+      "needs": [
+        "mp",
+        "position"
+      ],
+      "stale": false
+    },
+    "c01j3": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "L"
+      ],
+      "tempo": "빠른 순환",
+      "trait": "가로 대형, 스택 및 타점 관리",
+      "provides": [],
+      "needs": [
+        "mp",
+        "position"
+      ],
+      "stale": false
+    },
+    "c01j4": {
+      "updated": "2026-12-08",
+      "sizes": [
+        "L"
+      ],
+      "tempo": "지속형",
+      "trait": "설치기를 미리 배치, 소형 약세",
+      "provides": [],
+      "needs": [
+        "position"
+      ],
+      "stale": false
+    },
+    "c02j1": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "tempo": "예열형",
+      "trait": "예열 후 주력기 집중, MP 부담",
+      "provides": [],
+      "needs": [
+        "mp",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c02j2": {
+      "updated": "2026-12-08",
+      "sizes": [],
+      "tempo": "지속형",
+      "trait": "장기전 및 고방어 환경, 느린 시전",
+      "provides": [],
+      "needs": [],
+      "stale": false
+    },
+    "c02j3": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "M"
+      ],
+      "tempo": "빠른 순환",
+      "trait": "거리 조절, 예열, 파티 지원 범위 관리",
+      "provides": [],
+      "needs": [
+        "mp",
+        "ramp",
+        "position"
+      ],
+      "stale": false
+    },
+    "c02j4": {
+      "updated": "2026-12-15",
+      "sizes": [
+        "L"
+      ],
+      "tempo": "예열형",
+      "trait": "마클·대형 딜, 소형 불리",
+      "provides": [
+        "consumable"
+      ],
+      "needs": [
+        "master",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c03j1": {
+      "updated": "2026-12-13",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "tempo": "빠른 순환",
+      "trait": "빠른 공격, 거리에 따른 타격 변화",
+      "provides": [],
+      "needs": [
+        "position"
+      ],
+      "stale": false
+    },
+    "c03j2": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "tempo": "빠른 순환",
+      "trait": "세로 대형, 공중 체류 및 액티브 활용",
+      "provides": [],
+      "needs": [
+        "position"
+      ],
+      "stale": false
+    },
+    "c03j3": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "S"
+      ],
+      "tempo": "빠른 순환",
+      "trait": "소형, 각성 및 쿨 관리",
+      "provides": [],
+      "needs": [
+        "mp"
+      ],
+      "stale": false
+    },
+    "c03j4": {
+      "updated": "2026-12-10",
+      "sizes": [
+        "L"
+      ],
+      "tempo": "예열형",
+      "trait": "가로 대형, 파티 보호 지원",
+      "provides": [
+        "guard",
+        "mp",
+        "shield",
+        "cleanse"
+      ],
+      "needs": [
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c04j1": {
+      "updated": "2026-12-13",
+      "sizes": [
+        "S"
+      ],
+      "tempo": "지속형",
+      "trait": "소형 타점, 각성·거리 관리",
+      "provides": [],
+      "needs": [
+        "position"
+      ],
+      "stale": false
+    },
+    "c04j2": {
+      "updated": "2026-12-13",
+      "sizes": [
+        "S"
+      ],
+      "tempo": "순간형",
+      "trait": "극소형, 딜 집중 및 디버프 갱신",
+      "provides": [
+        "debuff"
+      ],
+      "needs": [
+        "position"
+      ],
+      "stale": false
+    },
+    "c04j3": {
+      "updated": "2026-12-13",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "tempo": "거리형",
+      "trait": "중대형 거리 조절, 체력관리 및 짧은 효과 갱신",
+      "provides": [
+        "debuff"
+      ],
+      "needs": [
+        "guard",
+        "position"
+      ],
+      "stale": false
+    },
+    "c04j4": {
+      "updated": "2026-12-13",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "tempo": "순환형",
+      "trait": "거리 조절 및 타격형 디버프",
+      "provides": [
+        "debuff"
+      ],
+      "needs": [
+        "position"
+      ],
+      "stale": false
+    },
+    "c05j1": {
+      "updated": "2026-12-10",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "tempo": "지속형",
+      "trait": "소중형, 설치기, 파티 피해 감소",
+      "provides": [
+        "guard"
+      ],
+      "needs": [
+        "position"
+      ],
+      "stale": false
+    },
+    "c05j2": {
+      "updated": "2026-12-14",
+      "sizes": [
+        "L"
+      ],
+      "tempo": "빠른 순환",
+      "trait": "대형, 파티 피해 감소·하액 피해 지원",
+      "provides": [
+        "guard",
+        "hyperDamage"
+      ],
+      "needs": [
+        "mp"
+      ],
+      "stale": false
+    },
+    "c05j3": {
+      "updated": "2026-12-08",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "tempo": "지속형",
+      "trait": "보스별 스킬 선택, 유도 적중 조건",
+      "provides": [],
+      "needs": [
+        "position"
+      ],
+      "stale": false
+    },
+    "c05j4": {
+      "updated": "2026-12-20",
+      "sizes": [],
+      "tempo": "예열형",
+      "trait": "마클·도출 중심, 설치 및 에센시아 조합 의존",
+      "provides": [],
+      "needs": [
+        "master",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c06j1": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "tempo": "",
+      "trait": "소중형, 슈퍼아머·파티 피해 완화",
+      "provides": [
+        "guard"
+      ],
+      "needs": [
+        "mp"
+      ],
+      "stale": false
+    },
+    "c06j2": {
+      "updated": "2026-12-13",
+      "sizes": [],
+      "tempo": "순간형",
+      "trait": "짧은 딜타임, 고방어 환경 및 거리 조절",
+      "provides": [],
+      "needs": [
+        "mp",
+        "position"
+      ],
+      "stale": false
+    },
+    "c06j3": {
+      "updated": "2026-12-15",
+      "sizes": [
+        "L"
+      ],
+      "tempo": "지속형",
+      "trait": "대형 화력, 긴 타격 완료 시간과 예열",
+      "provides": [
+        "guard"
+      ],
+      "needs": [
+        "position",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c06j4": {
+      "updated": "2026-12-13",
+      "sizes": [],
+      "tempo": "지원",
+      "trait": "특수자원 지원, 힐 운용",
+      "provides": [
+        "heal",
+        "resource"
+      ],
+      "needs": [
+        "mp"
+      ],
+      "stale": false
+    },
+    "c07j1": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "tempo": "거리형",
+      "trait": "소중형, 기력 및 오의 관리",
+      "provides": [],
+      "needs": [
+        "resource",
+        "position"
+      ],
+      "stale": false
+    },
+    "c07j2": {
+      "updated": "2026-12-16",
+      "sizes": [
+        "L"
+      ],
+      "tempo": "지속형",
+      "trait": "대형 오의, 긴 시전 및 기력 관리",
+      "provides": [],
+      "needs": [
+        "resource",
+        "guard"
+      ],
+      "stale": false
+    },
+    "c07j3": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "tempo": "지속형",
+      "trait": "중대형 장기전, 시너지 시전 부담",
+      "provides": [],
+      "needs": [],
+      "stale": false
+    },
+    "c07j4": {
+      "updated": "2026-12-12",
+      "sizes": [],
+      "tempo": "지원",
+      "trait": "힐 지속과 지원 효과 유지",
+      "provides": [
+        "heal"
+      ],
+      "needs": [],
+      "stale": false
+    },
+    "c08j1": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "tempo": "예열형",
+      "trait": "세로 대형, 파티 크리·극대 보조",
+      "provides": [
+        "crit"
+      ],
+      "needs": [
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c08j2": {
+      "updated": "2026-12-17",
+      "sizes": [],
+      "tempo": "순간형",
+      "trait": "주력기 집중, 짧은 딜 압축",
+      "provides": [],
+      "needs": [],
+      "stale": false
+    },
+    "c08j3": {
+      "updated": "2026-12-19",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "tempo": "순간형",
+      "trait": "거리·체력 관리, 빠른 주력기",
+      "provides": [],
+      "needs": [
+        "position",
+        "guard"
+      ],
+      "stale": false
+    },
+    "c08j4": {
+      "updated": "2026-12-08",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "tempo": "순간형",
+      "trait": "빠른 발동, 파티 생존 안정성",
+      "provides": [
+        "guard"
+      ],
+      "needs": [
+        "position"
+      ],
+      "stale": false
+    },
+    "c09j1": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "tempo": "순환형",
+      "trait": "소중형 각성, 디버프 조건",
+      "provides": [
+        "debuff"
+      ],
+      "needs": [
+        "resource"
+      ],
+      "stale": false
+    },
+    "c09j2": {
+      "updated": "2026-12-10",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "tempo": "지속형",
+      "trait": "장기전·조건부 순간딜, 마클 가속 의존",
+      "provides": [],
+      "needs": [
+        "master",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c09j3": {
+      "updated": "2026-12-19",
+      "sizes": [
+        "L"
+      ],
+      "tempo": "빠른 순환",
+      "trait": "대형 주력기 집중, 타격형 지원과 거리",
+      "provides": [
+        "debuff"
+      ],
+      "needs": [
+        "master",
+        "resource",
+        "position",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c09j4": {
+      "updated": "2026-12-09",
+      "sizes": [],
+      "tempo": "지원",
+      "trait": "원거리 힐, 하액·마클 가속, 자원 보조",
+      "provides": [
+        "heal",
+        "resource",
+        "hyper",
+        "master"
+      ],
+      "needs": [],
+      "stale": false
+    },
+    "c10j1": {
+      "updated": "2026-12-10",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "tempo": "예열형",
+      "trait": "디버프 면역에 민감, 자원 수급 변동",
+      "provides": [
+        "debuff"
+      ],
+      "needs": [
+        "resource",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c10j2": {
+      "updated": "2026-12-18",
+      "sizes": [],
+      "tempo": "순환형",
+      "trait": "자원 순환, 디버프 유지 및 높은 MP 소모",
+      "provides": [
+        "debuff"
+      ],
+      "needs": [
+        "mp",
+        "resource"
+      ],
+      "stale": false
+    },
+    "c10j3": {
+      "updated": "2026-12-10",
+      "sizes": [],
+      "tempo": "예열형",
+      "trait": "변신 및 거리 조절, 자체 생존력",
+      "provides": [],
+      "needs": [
+        "position",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c10j4": {
+      "updated": "2026-12-08",
+      "sizes": [],
+      "tempo": "지원",
+      "trait": "순간 피해 감소, 지속 힐",
+      "provides": [
+        "guard",
+        "heal"
+      ],
+      "needs": [],
+      "stale": false
+    },
+    "c12j1": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "tempo": "빠른 순환",
+      "trait": "대형·초대형, 빠른 회전",
+      "provides": [],
+      "needs": [],
+      "stale": false
+    },
+    "c12j2": {
+      "updated": "2026-12-17",
+      "sizes": [],
+      "tempo": "지원",
+      "trait": "힐·특수자원·디버프 해제 보조",
+      "provides": [
+        "heal",
+        "resource"
+      ],
+      "needs": [],
+      "stale": false
+    },
+    "c12j3": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "tempo": "빠른 순환",
+      "trait": "가로 대형, 설치·거리 민감",
+      "provides": [],
+      "needs": [
+        "position"
+      ],
+      "stale": false
+    },
+    "c12j4": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "tempo": "순간형",
+      "trait": "소중형 단타, 쿨과 거리 제약",
+      "provides": [],
+      "needs": [
+        "mp",
+        "position"
+      ],
+      "stale": false
+    },
+    "c13j1": {
+      "updated": "2026-12-13",
+      "sizes": [
+        "L"
+      ],
+      "tempo": "순간형",
+      "trait": "강렬 주력기·충전·하액, 벽 및 대형 상성",
+      "provides": [],
+      "needs": [
+        "hyper",
+        "resource",
+        "position"
+      ],
+      "stale": false
+    },
+    "c13j2": {
+      "updated": "2026-12-08",
+      "sizes": [],
+      "tempo": "지원",
+      "trait": "긴 빙결, 힐 유지 제약",
+      "provides": [
+        "freeze",
+        "heal"
+      ],
+      "needs": [],
+      "stale": false
+    },
+    "c13j4": {
+      "updated": "2026-12-09",
+      "sizes": [],
+      "tempo": "순환형",
+      "trait": "거리 조절, 동작속도 의존",
+      "provides": [],
+      "needs": [
+        "position"
+      ],
+      "stale": false
+    },
+    "c13j3": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "tempo": "지속형",
+      "trait": "검은 기운 예열, 하액 가속 유틸",
+      "provides": [
+        "hyper"
+      ],
+      "needs": [
+        "resource",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c14j1": {
+      "updated": "2026-12-12",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "tempo": "순간형",
+      "trait": "짧은 딜타임, 달 각성 및 격려 의존",
+      "provides": [],
+      "needs": [
+        "resource",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c14j2": {
+      "updated": "2026-12-13",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "tempo": "순환형",
+      "trait": "마클·대형 타격, 디버프 면역 보조",
+      "provides": [],
+      "needs": [
+        "master",
+        "position"
+      ],
+      "stale": false
+    },
+    "c14j3": {
+      "updated": "2026-12-09",
+      "sizes": [],
+      "tempo": "지원",
+      "trait": "하액·마클 가속, 구원 및 힐",
+      "provides": [
+        "heal",
+        "hyper",
+        "master",
+        "resource",
+        "guard"
+      ],
+      "needs": [],
+      "stale": false
+    },
+    "c14j4": {
+      "updated": "2026-12-12",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "tempo": "지속형",
+      "trait": "각성 예열, 이동 보스 타격 제약",
+      "provides": [],
+      "needs": [
+        "position",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c15j1": {
+      "updated": "2026-12-09",
+      "sizes": [],
+      "tempo": "빠른 순환",
+      "trait": "빠른 시전과 MP 소모",
+      "provides": [],
+      "needs": [
+        "mp"
+      ],
+      "stale": false
+    },
+    "c15j2": {
+      "updated": "2026-12-09",
+      "sizes": [],
+      "tempo": "지원",
+      "trait": "서약 대상 추가 지원, 보호막",
+      "provides": [
+        "heal",
+        "shield"
+      ],
+      "needs": [],
+      "stale": false
+    },
+    "c15j3": {
+      "updated": "2026-12-09",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "tempo": "지속형",
+      "trait": "틈 관리, 특자 회복 지원에 불리할 수 있음",
+      "provides": [
+        "debuff"
+      ],
+      "needs": [
+        "resourceRisk",
+        "position"
+      ],
+      "stale": false
+    },
+    "c15j4": {
+      "updated": "2026-12-11",
+      "sizes": [],
+      "tempo": "순간형",
+      "trait": "짧은 딜타임, 특수자원·예열",
+      "provides": [],
+      "needs": [
+        "resourceRisk",
+        "ramp"
+      ],
+      "stale": false
+    },
+    "c16j1": {
+      "updated": "2026-12-09",
+      "sizes": [],
+      "tempo": "빠른 순환",
+      "trait": "패치 이후 재검토 필요",
+      "provides": [],
+      "needs": [],
+      "stale": true
+    }
+  },
+  "partyCheckedAt": "2026-12-21",
+  "oathSource": "https://elsword.nexon.com/News/Notice/View?n4ArticleSN=148630"
+}
