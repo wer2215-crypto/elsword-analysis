@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-31T01:24:30.439858+00:00",
-  "observedVersion": "L.261217.1_3",
+  "checkedAt": "2026-12-31T16:51:08.655525+00:00",
+  "observedVersion": "L.261231.1_3",
   "state": "version-only",
   "message": "CoboDex 버전 확인 성공 · 전체 상세 툴팁 피드 미연결",
-  "nameState": "current",
-  "nameMessage": "공개 스킬트리 이름 사전 확인 완료",
-  "nameClasses": 25,
+  "nameState": "error",
+  "nameMessage": "스킬명 수집 중단 · 기존 데이터 유지: Unexpected class heading: 코멧 크루세이더",
+  "nameClasses": 0,
   "supportedClasses": 25
 }
